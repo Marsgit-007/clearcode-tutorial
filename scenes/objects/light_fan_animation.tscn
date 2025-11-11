@@ -1,0 +1,214 @@
+[gd_scene load_steps=51 format=3 uid="uid://b2tdi6o6lihke"]
+
+[ext_resource type="Texture2D" uid="uid://hhq4yluq2gjt" path="res://graphics/lights/fan_animation/00000.png" id="1_jdj7o"]
+[ext_resource type="Texture2D" uid="uid://dawp1w71ddx7p" path="res://graphics/lights/fan_animation/00001.png" id="2_2frb4"]
+[ext_resource type="Texture2D" uid="uid://biuk13xxa6clj" path="res://graphics/lights/fan_animation/00002.png" id="3_26jln"]
+[ext_resource type="Texture2D" uid="uid://pkolrnmhpgc7" path="res://graphics/lights/fan_animation/00003.png" id="4_bnceg"]
+[ext_resource type="Texture2D" uid="uid://dwkuu1gcnktxh" path="res://graphics/lights/fan_animation/00004.png" id="5_luw7w"]
+[ext_resource type="Texture2D" uid="uid://dgb1i2cummdpo" path="res://graphics/lights/fan_animation/00005.png" id="6_vwh48"]
+[ext_resource type="Texture2D" uid="uid://blxh2au7xcb42" path="res://graphics/lights/fan_animation/00006.png" id="7_j5ds1"]
+[ext_resource type="Texture2D" uid="uid://crtd2poggbdkp" path="res://graphics/lights/fan_animation/00007.png" id="8_k80md"]
+[ext_resource type="Texture2D" uid="uid://f6ubvfthr4x7" path="res://graphics/lights/fan_animation/00008.png" id="9_jkvry"]
+[ext_resource type="Texture2D" uid="uid://b7avaoghibraf" path="res://graphics/lights/fan_animation/00009.png" id="10_okvvx"]
+[ext_resource type="Texture2D" uid="uid://yvc2k6w166kn" path="res://graphics/lights/fan_animation/00010.png" id="11_sb00g"]
+[ext_resource type="Texture2D" uid="uid://b11pnk6ayv42p" path="res://graphics/lights/fan_animation/00011.png" id="12_oygj0"]
+[ext_resource type="Texture2D" uid="uid://bt4rpgi8yfkyi" path="res://graphics/lights/fan_animation/00012.png" id="13_srg8v"]
+[ext_resource type="Texture2D" uid="uid://bmtokwludlony" path="res://graphics/lights/fan_animation/00013.png" id="14_5pfgh"]
+[ext_resource type="Texture2D" uid="uid://n05f0bbs3rre" path="res://graphics/lights/fan_animation/00014.png" id="15_yc3fk"]
+[ext_resource type="Texture2D" uid="uid://rv6i5c8h2weq" path="res://graphics/lights/fan_animation/00015.png" id="16_xqhlv"]
+[ext_resource type="Texture2D" uid="uid://dg3w8852mragk" path="res://graphics/lights/fan_animation/00016.png" id="17_x56rl"]
+[ext_resource type="Texture2D" uid="uid://blopdhntu1nvp" path="res://graphics/lights/fan_animation/00017.png" id="18_idl35"]
+[ext_resource type="Texture2D" uid="uid://c11h2u7y0k18m" path="res://graphics/lights/fan_animation/00018.png" id="19_50e5k"]
+[ext_resource type="Texture2D" uid="uid://frr6jh2suiyg" path="res://graphics/lights/fan_animation/00019.png" id="20_hxv8g"]
+[ext_resource type="Texture2D" uid="uid://dm5qnbewl3s3v" path="res://graphics/lights/fan_animation/00020.png" id="21_g5cs2"]
+[ext_resource type="Texture2D" uid="uid://c3fui37gg6yp" path="res://graphics/lights/fan_animation/00021.png" id="22_iyeh7"]
+[ext_resource type="Texture2D" uid="uid://dokdm5br7vx4q" path="res://graphics/lights/fan_animation/00022.png" id="23_js0jl"]
+[ext_resource type="Texture2D" uid="uid://bbqx140tnhny3" path="res://graphics/lights/fan_animation/00023.png" id="24_1jhqs"]
+[ext_resource type="Texture2D" uid="uid://bd55pexrmw2cr" path="res://graphics/lights/fan_animation/00024.png" id="25_77qor"]
+[ext_resource type="Texture2D" uid="uid://d3818tjkmwfml" path="res://graphics/lights/fan_animation/00025.png" id="26_xmflc"]
+[ext_resource type="Texture2D" uid="uid://bpkn77nwyderw" path="res://graphics/lights/fan_animation/00026.png" id="27_mcin0"]
+[ext_resource type="Texture2D" uid="uid://cy8ho4bk22w7w" path="res://graphics/lights/fan_animation/00027.png" id="28_slea3"]
+[ext_resource type="Texture2D" uid="uid://dw4qb7uvrjrbl" path="res://graphics/lights/fan_animation/00028.png" id="29_y2ltj"]
+[ext_resource type="Texture2D" uid="uid://v1nrf0c0imhe" path="res://graphics/lights/fan_animation/00029.png" id="30_6jqva"]
+[ext_resource type="Texture2D" uid="uid://dab6tbdmg0mdh" path="res://graphics/lights/fan_animation/00030.png" id="31_ctjrv"]
+[ext_resource type="Texture2D" uid="uid://ba4ic8mj1tmai" path="res://graphics/lights/fan_animation/00031.png" id="32_xp3k2"]
+[ext_resource type="Texture2D" uid="uid://cfuxi8gh32huf" path="res://graphics/lights/fan_animation/00032.png" id="33_kmubr"]
+[ext_resource type="Texture2D" uid="uid://wyk450b40e7k" path="res://graphics/lights/fan_animation/00033.png" id="34_oodul"]
+[ext_resource type="Texture2D" uid="uid://c0pgnmmg1gob3" path="res://graphics/lights/fan_animation/00034.png" id="35_lje4e"]
+[ext_resource type="Texture2D" uid="uid://cfr0xo8xk0srx" path="res://graphics/lights/fan_animation/00035.png" id="36_tvk7b"]
+[ext_resource type="Texture2D" uid="uid://syu81rpgpw6p" path="res://graphics/lights/fan_animation/00036.png" id="37_khvb6"]
+[ext_resource type="Texture2D" uid="uid://drvbhvhdfc7cj" path="res://graphics/lights/fan_animation/00037.png" id="38_1aqcu"]
+[ext_resource type="Texture2D" uid="uid://ce4cxgte27b6o" path="res://graphics/lights/fan_animation/00038.png" id="39_6qhxw"]
+[ext_resource type="Texture2D" uid="uid://i0qxmx8vlnte" path="res://graphics/lights/fan_animation/00039.png" id="40_rq1rf"]
+[ext_resource type="Texture2D" uid="uid://cnid1xtuo2lwl" path="res://graphics/lights/fan_animation/00040.png" id="41_drgti"]
+[ext_resource type="Texture2D" uid="uid://o5l3erofnc23" path="res://graphics/lights/fan_animation/00041.png" id="42_kdjqx"]
+[ext_resource type="Texture2D" uid="uid://c3uvcyujfjq5c" path="res://graphics/lights/fan_animation/00042.png" id="43_dhohi"]
+[ext_resource type="Texture2D" uid="uid://o8x7dtlj1pss" path="res://graphics/lights/fan_animation/00043.png" id="44_22cp6"]
+[ext_resource type="Texture2D" uid="uid://cbfxu8cbebxr8" path="res://graphics/lights/fan_animation/00044.png" id="45_lihcr"]
+[ext_resource type="Texture2D" uid="uid://dfvda33n00mxy" path="res://graphics/lights/fan_animation/00045.png" id="46_83561"]
+[ext_resource type="Texture2D" uid="uid://bh2uw2yaf5p5r" path="res://graphics/lights/fan_animation/00046.png" id="47_qbhql"]
+[ext_resource type="Texture2D" uid="uid://chd6ld0ld1lmb" path="res://graphics/lights/fan_animation/00047.png" id="48_nofv0"]
+[ext_resource type="Texture2D" uid="uid://cpvmq12ucgp07" path="res://graphics/lights/textures/circle.png" id="49_vn01m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_khm4l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jdj7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2frb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_26jln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_bnceg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_luw7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vwh48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_j5ds1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k80md")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jkvry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_okvvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sb00g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oygj0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_srg8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5pfgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_yc3fk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xqhlv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_x56rl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_idl35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_50e5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_hxv8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_g5cs2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_iyeh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_js0jl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_1jhqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_77qor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xmflc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_mcin0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_slea3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_y2ltj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6jqva")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ctjrv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_xp3k2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_kmubr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_oodul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_lje4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_tvk7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_khvb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_1aqcu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6qhxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_rq1rf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_drgti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_kdjqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_dhohi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_22cp6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_lihcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_83561")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_qbhql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_nofv0")
+}],
+"loop": true,
+"name": &"default",
+"speed": 24.0
+}]
+
+[node name="LightFanAnimation" type="AnimatedSprite2D"]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_khm4l")
+autoplay = "default"
+frame_progress = 0.0294525
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+energy = 1.5
+texture = ExtResource("49_vn01m")
+texture_scale = 1.65

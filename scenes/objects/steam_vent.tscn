@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3 uid="uid://dmq3u0otpn1nl"]
+
+[ext_resource type="Texture2D" uid="uid://b3wyh5niux4hp" path="res://graphics/objects/ventilation_hole.png" id="1_qqbo6"]
+[ext_resource type="Texture2D" uid="uid://bxaovugj141wy" path="res://graphics/decals/white.png" id="2_4qeas"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2po07"]
+radius = 89.0056
+
+[sub_resource type="Gradient" id="Gradient_sp16o"]
+offsets = PackedFloat32Array(0, 0.996324)
+colors = PackedColorArray(0.631373, 0.631373, 0.631373, 1, 0, 0, 0, 0.298039)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_8jm3i"]
+gradient = SubResource("Gradient_sp16o")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6hl7a"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 67.58
+gravity = Vector3(70, -60, 0)
+scale_max = 3.0
+color_ramp = SubResource("GradientTexture1D_8jm3i")
+
+[node name="SteamVent" type="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_2po07")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_qqbo6")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+amount = 40
+process_material = SubResource("ParticleProcessMaterial_6hl7a")
+texture = ExtResource("2_4qeas")

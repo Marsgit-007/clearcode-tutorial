@@ -1,0 +1,57 @@
+[gd_scene load_steps=6 format=3 uid="uid://befcmmecm6y6w"]
+
+[ext_resource type="PackedScene" uid="uid://w685qad8qrh4" path="res://scenes/container/item_container.tscn" id="1_d1s2p"]
+[ext_resource type="Texture2D" uid="uid://b3e6gtqeedbhp" path="res://graphics/objects/box/base.png" id="2_roctn"]
+[ext_resource type="Script" path="res://scenes/container/crate.gd" id="2_yvbf6"]
+[ext_resource type="Texture2D" uid="uid://b15ouyvhiwiau" path="res://graphics/objects/box/lid.png" id="3_e160o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ejqdv"]
+size = Vector2(409, 175)
+
+[node name="crate" instance=ExtResource("1_d1s2p")]
+collision_mask = 15
+script = ExtResource("2_yvbf6")
+
+[node name="BaseSprite" parent="." index="0"]
+texture = ExtResource("2_roctn")
+
+[node name="LidSprite" parent="." index="1"]
+position = Vector2(0, 16)
+texture = ExtResource("3_e160o")
+
+[node name="CollisionShape2D" parent="." index="2"]
+position = Vector2(1.5, 2.5)
+shape = SubResource("RectangleShape2D_ejqdv")
+
+[node name="Marker2D" type="Marker2D" parent="SpawnPositions" index="0"]
+position = Vector2(129, 37)
+
+[node name="Marker2D9" type="Marker2D" parent="SpawnPositions" index="1"]
+position = Vector2(134, -22)
+
+[node name="Marker2D2" type="Marker2D" parent="SpawnPositions" index="2"]
+position = Vector2(61, -23)
+
+[node name="Marker2D3" type="Marker2D" parent="SpawnPositions" index="3"]
+position = Vector2(-129, 28)
+
+[node name="Marker2D4" type="Marker2D" parent="SpawnPositions" index="4"]
+position = Vector2(41, 39)
+
+[node name="Marker2D10" type="Marker2D" parent="SpawnPositions" index="5"]
+position = Vector2(97, 33)
+
+[node name="Marker2D8" type="Marker2D" parent="SpawnPositions" index="6"]
+position = Vector2(-31, 23)
+
+[node name="Marker2D11" type="Marker2D" parent="SpawnPositions" index="7"]
+position = Vector2(0, 39)
+
+[node name="Marker2D5" type="Marker2D" parent="SpawnPositions" index="8"]
+position = Vector2(-77, 41)
+
+[node name="Marker2D7" type="Marker2D" parent="SpawnPositions" index="9"]
+position = Vector2(-58, -24)
+
+[node name="Marker2D6" type="Marker2D" parent="SpawnPositions" index="10"]
+position = Vector2(-121, -29)

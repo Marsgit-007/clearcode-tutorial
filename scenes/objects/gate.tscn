@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://bg3cs2k0pbx03"]
+
+[ext_resource type="Script" path="res://scenes/objects/gate.gd" id="1_faxkq"]
+[ext_resource type="Texture2D" uid="uid://snanrmrf5txo" path="res://graphics/objects/gate.png" id="1_llvnv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nhd8k"]
+size = Vector2(824, 157.5)
+
+[node name="gate" type="StaticBody2D"]
+collision_layer = 4
+collision_mask = 11
+script = ExtResource("1_faxkq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_llvnv")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-1430, -795, -1430, 595, -1349, 726, -1248, 773, -370, 777, -370, 603, 477, 595, 494, 773, 888, 781, 1388, 773, 1448, 739, 1507, 667, 1545, 599, 1549, 497, 1541, -782)
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(58, 692)
+shape = SubResource("RectangleShape2D_nhd8k")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

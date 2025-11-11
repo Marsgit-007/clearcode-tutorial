@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dloyj5fn52wp6"]
+
+[ext_resource type="Texture2D" uid="uid://be586usqjxpp0" path="res://graphics/objects/Billboard.png" id="1_jbuib"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_btgxt"]
+size = Vector2(1233, 62)
+
+[node name="billboard" type="StaticBody2D"]
+collision_layer = 4
+collision_mask = 11
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_jbuib")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2.5, -6)
+shape = SubResource("RectangleShape2D_btgxt")

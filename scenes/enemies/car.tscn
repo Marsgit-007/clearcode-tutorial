@@ -1,0 +1,177 @@
+[gd_scene load_steps=9 format=3 uid="uid://37w2aticst8x"]
+
+[ext_resource type="Script" path="res://scenes/enemies/car.gd" id="1_gb8yb"]
+[ext_resource type="Texture2D" uid="uid://dyiq7fjm3o7tp" path="res://graphics/car/main.png" id="2_8by3p"]
+[ext_resource type="Texture2D" uid="uid://b75nvm1bwdn1u" path="res://graphics/car/turret.png" id="3_ya2xl"]
+[ext_resource type="Texture2D" uid="uid://cd36wisbv8tc3" path="res://graphics/explosions/gun.png" id="4_v6bdx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7ptq4"]
+radius = 649.077
+
+[sub_resource type="Animation" id="Animation_xym20"]
+resource_name = "LaserLoad"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Turret/RayCast2D/Line2D:width")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.933333, 1.83333, 1.93333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 10.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Turret/RayCast2D2/Line2D2:width")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.933333, 1.8333, 1.93333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 10.0, 0.0]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.8333),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"fire"
+}]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Turret/Gun:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.83333, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Turret/Gun2:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1.8333, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_1md6f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Turret/RayCast2D/Line2D:width")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Turret/Gun:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qafeu"]
+_data = {
+"LaserLoad": SubResource("Animation_xym20"),
+"RESET": SubResource("Animation_1md6f")
+}
+
+[node name="Car" type="PathFollow2D"]
+script = ExtResource("1_gb8yb")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+collision_layer = 2
+collision_mask = 11
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CharacterBody2D"]
+polygon = PackedVector2Array(71, -165, 111, -168, 154, -161, 160, -155, 164, -132, 164, -103, 150, -99, 167, -92, 186, -84, 190, -109, 188, -130, 175, -151, 185, -157, 196, -146, 215, -117, 213, -102, 215, -88, 231, -90, 229, -63, 219, -52, 222, -33, 231, -28, 236, -2, 232, 18, 230, 36, 221, 42, 221, 62, 231, 66, 231, 88, 228, 98, 219, 112, 217, 146, 201, 163, 170, 168, 176, 150, 188, 125, 183, 102, 174, 107, 166, 122, 167, 147, 160, 166, 146, 175, 116, 179, 79, 184, 47, 176, 39, 140, 35, 127, 1, 134, -19, 138, -32, 123, -50, 104, -67, 90, -76, 104, -55, 109, -41, 127, -44, 139, -47, 167, -75, 184, -122, 194, -183, 186, -190, 159, -188, 120, -181, 111, -166, 110, -162, 87, -188, 86, -189, 62, -207, 52, -213, 52, -232, 57, -236, 46, -251, 44, -254, -27, -247, -36, -239, -37, -233, -51, -216, -51, -208, -42, -191, -47, -191, -62, -189, -76, -168, -74, -159, -74, -168, -95, -186, -106, -192, -136, -188, -168, -172, -170, -119, -175, -90, -176, -52, -167, -45, -158, -45, -135, -45, -111, -51, -103, -29, -111, -12, -125, 9, -128, 39, -123, 50, -152)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(43, 5)
+rotation = 1.5708
+texture = ExtResource("2_8by3p")
+
+[node name="NoticeArea" type="Area2D" parent="."]
+collision_layer = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NoticeArea"]
+position = Vector2(1, 14)
+shape = SubResource("CircleShape2D_7ptq4")
+
+[node name="Turret" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Turret"]
+rotation = 1.5708
+texture = ExtResource("3_ya2xl")
+
+[node name="Gun" type="Sprite2D" parent="Turret"]
+visible = false
+position = Vector2(132, -24)
+rotation = -1.5708
+scale = Vector2(0.473611, 0.585123)
+texture = ExtResource("4_v6bdx")
+
+[node name="Gun2" type="Sprite2D" parent="Turret"]
+visible = false
+position = Vector2(133, 28)
+rotation = -1.5708
+scale = Vector2(0.473611, 0.585123)
+texture = ExtResource("4_v6bdx")
+
+[node name="RayCast2D" type="RayCast2D" parent="Turret"]
+position = Vector2(113, -26)
+target_position = Vector2(531, -2)
+
+[node name="Line2D" type="Line2D" parent="Turret/RayCast2D"]
+points = PackedVector2Array(-1, 0, 531, -2)
+width = 0.0
+default_color = Color(1, 0, 0, 1)
+
+[node name="RayCast2D2" type="RayCast2D" parent="Turret"]
+position = Vector2(113, 31)
+target_position = Vector2(531, -2)
+
+[node name="Line2D2" type="Line2D" parent="Turret/RayCast2D2"]
+points = PackedVector2Array(-1, 0, 534, -2)
+width = 8.66695
+default_color = Color(1, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_qafeu")
+}
+
+[connection signal="body_entered" from="NoticeArea" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="NoticeArea" to="." method="_on_area_2d_body_exited"]

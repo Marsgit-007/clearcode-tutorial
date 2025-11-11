@@ -1,0 +1,198 @@
+[gd_scene load_steps=37 format=3 uid="uid://bvlexrbpeeiso"]
+
+[ext_resource type="Texture2D" uid="uid://qqgo283wshvf" path="res://graphics/enemies/bug/attack/00010.png" id="1_o5jws"]
+[ext_resource type="Script" path="res://scenes/enemies/bug.gd" id="1_vrpt7"]
+[ext_resource type="Texture2D" uid="uid://oucxim8f146u" path="res://graphics/enemies/bug/attack/00011.png" id="2_dgr76"]
+[ext_resource type="Shader" path="res://scenes/enemies/bug.gdshader" id="2_hbsbd"]
+[ext_resource type="Texture2D" uid="uid://dmtb2ybeb06w3" path="res://graphics/enemies/bug/attack/00012.png" id="3_5yxpm"]
+[ext_resource type="Texture2D" uid="uid://cgvj0am7466gb" path="res://graphics/enemies/bug/attack/00013.png" id="4_f1u1h"]
+[ext_resource type="Texture2D" uid="uid://cddndxo3akech" path="res://graphics/enemies/bug/attack/00014.png" id="5_ua0oo"]
+[ext_resource type="Texture2D" uid="uid://bgjo36qdwvqt7" path="res://graphics/enemies/bug/attack/00015.png" id="6_6vhqm"]
+[ext_resource type="Texture2D" uid="uid://cu1yunxtxgcjf" path="res://graphics/enemies/bug/attack/00016.png" id="7_vem4t"]
+[ext_resource type="Texture2D" uid="uid://clunaix5xra6c" path="res://graphics/enemies/bug/attack/00017.png" id="8_5fnki"]
+[ext_resource type="Texture2D" uid="uid://bvhhmluoww2t0" path="res://graphics/enemies/bug/attack/00018.png" id="9_yqbwt"]
+[ext_resource type="Texture2D" uid="uid://bhb70eot1mhwj" path="res://graphics/enemies/bug/attack/00019.png" id="10_ihpuc"]
+[ext_resource type="Texture2D" uid="uid://o0o40x8uij6a" path="res://graphics/enemies/bug/attack/00020.png" id="11_tjo2d"]
+[ext_resource type="Texture2D" uid="uid://co8k2q66yinyf" path="res://graphics/enemies/bug/attack/00021.png" id="12_oxsev"]
+[ext_resource type="Texture2D" uid="uid://jks6s8vxaqia" path="res://graphics/enemies/bug/attack/00022.png" id="13_ml15i"]
+[ext_resource type="Texture2D" uid="uid://37nbksggxnva" path="res://graphics/enemies/bug/attack/00023.png" id="14_rmi68"]
+[ext_resource type="Texture2D" uid="uid://pf3i3vh3kxp" path="res://graphics/enemies/bug/attack/00024.png" id="15_ba05e"]
+[ext_resource type="Texture2D" uid="uid://cyoyrrhwsvres" path="res://graphics/enemies/bug/attack/00025.png" id="16_0jj0p"]
+[ext_resource type="Texture2D" uid="uid://dathkmoo0a8pm" path="res://graphics/enemies/bug/attack/00026.png" id="17_pxlnf"]
+[ext_resource type="Texture2D" uid="uid://bxk8wmobnbyoi" path="res://graphics/enemies/bug/attack/00027.png" id="18_ep4on"]
+[ext_resource type="Texture2D" uid="uid://bssbln53vdeq4" path="res://graphics/enemies/bug/attack/00028.png" id="19_6l17q"]
+[ext_resource type="Texture2D" uid="uid://dmyyoq2i6epgk" path="res://graphics/enemies/bug/attack/00029.png" id="20_qyjtb"]
+[ext_resource type="Texture2D" uid="uid://bq7knkvea3phm" path="res://graphics/enemies/bug/attack/00030.png" id="21_k3bd7"]
+[ext_resource type="Texture2D" uid="uid://kuwgiyejcqgc" path="res://graphics/enemies/bug/walk/00000.png" id="22_wdjep"]
+[ext_resource type="Texture2D" uid="uid://8x4gx5j22pbl" path="res://graphics/enemies/bug/walk/00001.png" id="23_ckoa3"]
+[ext_resource type="Texture2D" uid="uid://uhmlcaaxygak" path="res://graphics/enemies/bug/walk/00002.png" id="24_k164a"]
+[ext_resource type="Texture2D" uid="uid://br154lvntatv3" path="res://graphics/enemies/bug/walk/00003.png" id="25_l1jft"]
+[ext_resource type="Texture2D" uid="uid://yx6hejw5815j" path="res://graphics/enemies/bug/walk/00004.png" id="26_720np"]
+[ext_resource type="Texture2D" uid="uid://2bibk0irdowc" path="res://graphics/enemies/bug/walk/00005.png" id="27_2dykr"]
+[ext_resource type="Texture2D" uid="uid://bq1buhxgxjec5" path="res://graphics/enemies/bug/walk/00006.png" id="28_4jvua"]
+[ext_resource type="Texture2D" uid="uid://cerrf4dfdbfsi" path="res://graphics/enemies/bug/walk/00007.png" id="29_oglqj"]
+[ext_resource type="Texture2D" uid="uid://c61tkds3ixf8" path="res://graphics/enemies/bug/walk/00008.png" id="30_nhgwq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2fqe0"]
+shader = ExtResource("2_hbsbd")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/progress = 0.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a0imd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o5jws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dgr76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5yxpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_f1u1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ua0oo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6vhqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vem4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5fnki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yqbwt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ihpuc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tjo2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oxsev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ml15i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_rmi68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ba05e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0jj0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pxlnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ep4on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6l17q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_qyjtb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_k3bd7")
+}],
+"loop": false,
+"name": &"attacking",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_wdjep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ckoa3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_k164a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_l1jft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_720np")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_2dykr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4jvua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_oglqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nhgwq")
+}],
+"loop": true,
+"name": &"walking",
+"speed": 30.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mwxy5"]
+radius = 1227.44
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c1j0o"]
+radius = 3593.05
+
+[node name="Bug" type="CharacterBody2D" groups=["Entity"]]
+scale = Vector2(0.2, 0.2)
+collision_layer = 2
+collision_mask = 15
+script = ExtResource("1_vrpt7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_2fqe0")
+rotation = 1.5708
+sprite_frames = SubResource("SpriteFrames_a0imd")
+animation = &"attacking"
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+build_mode = 1
+polygon = PackedVector2Array(399, -121, 433, -86, 470, -26, 502, 48, 514, 82, 510, 112, 521, 182, 528, 228, 535, 257, 613, 249, 713, 253, 834, 279, 871, 317, 881, 360, 922, 443, 922, 443, 937, 508, 915, 611, 890, 638, 851, 645, 811, 587, 709, 568, 641, 468, 575, 411, 534, 379, 564, 523, 556, 613, 524, 677, 484, 751, 398, 823, 288, 906, 88, 947, -127, 974, -314, 912, -401, 832, -507, 666, -563, 521, -514, 383, -567, 381, -629, 451, -680, 515, -756, 583, -822, 566, -863, 593, -854, 640, -854, 681, -926, 604, -946, 506, -933, 430, -884, 345, -841, 270, -735, 243, -639, 238, -552, 255, -518, 253, -475, 102, -441, 22, -401, -49, -371, -97, -341, -132, -348, -157, -376, -181, -412, -193, -456, -206, -531, -238, -578, -266, -618, -312, -633, -363, -605, -395, -590, -450, -586, -517, -567, -582, -539, -635, -514, -668, -490, -604, -465, -542, -429, -516, -391, -495, -386, -450, -356, -410, -333, -340, -325, -291, -290, -319, -291, -380, -276, -444, -248, -497, -206, -534, -171, -570, -171, -612, -233, -665, -290, -731, -290, -784, -259, -861, -218, -940, -188, -959, -188, -906, -188, -867, -186, -823, -146, -770, -135, -733, -89, -750, -55, -772, -29, -803, -4, -821, 24, -812, 29, -786, 77, -776, 101, -753, 145, -736, 164, -757, 169, -810, 196, -835, 196, -887, 192, -921, 201, -967, 243, -925, 256, -889, 299, -795, 298, -736, 273, -684, 218, -648, 173, -610, 209, -578, 262, -555, 284, -500, 313, -433, 349, -334, 377, -414, 401, -467, 462, -510, 511, -563, 539, -644, 534, -691, 586, -604, 632, -506, 632, -397, 643, -298, 549, -249, 469, -193, 384, -170)
+
+[node name="AttackArea" type="Area2D" parent="."]
+collision_layer = 16
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+shape = SubResource("CircleShape2D_mwxy5")
+
+[node name="NoticeArea" type="Area2D" parent="."]
+visible = false
+collision_layer = 16
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NoticeArea"]
+visible = false
+shape = SubResource("CircleShape2D_c1j0o")
+
+[node name="timers" type="Node" parent="."]
+
+[node name="Invulnerable" type="Timer" parent="timers"]
+wait_time = 0.2
+
+[node name="AttackTimer" type="Timer" parent="timers"]
+one_shot = true
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]
+[connection signal="body_exited" from="AttackArea" to="." method="_on_attack_area_body_exited"]
+[connection signal="body_entered" from="NoticeArea" to="." method="_on_notice_area_body_entered"]
+[connection signal="body_exited" from="NoticeArea" to="." method="_on_notice_area_body_exited"]
+[connection signal="timeout" from="timers/Invulnerable" to="." method="_on_invulnerable_timeout"]
+[connection signal="timeout" from="timers/AttackTimer" to="." method="_on_attack_timer_timeout"]

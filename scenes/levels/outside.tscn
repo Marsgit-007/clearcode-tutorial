@@ -1,0 +1,173 @@
+[gd_scene load_steps=26 format=3 uid="uid://mkwywirijf05"]
+
+[ext_resource type="PackedScene" uid="uid://be7qkxcmwaika" path="res://scenes/levels/level.tscn" id="1_wjwx6"]
+[ext_resource type="PackedScene" uid="uid://bg3cs2k0pbx03" path="res://scenes/objects/gate.tscn" id="2_0mqcq"]
+[ext_resource type="Texture2D" uid="uid://dk7xw6swishcp" path="res://graphics/ground/stones.png" id="2_33dr5"]
+[ext_resource type="Script" path="res://scenes/levels/outside.gd" id="2_35dd1"]
+[ext_resource type="Texture2D" uid="uid://kr43umg2km10" path="res://graphics/decals/dirt_patch.png" id="3_f15u3"]
+[ext_resource type="Texture2D" uid="uid://iyfswwssi4b" path="res://graphics/decals/moss/moss_1.png" id="4_nt2ec"]
+[ext_resource type="Texture2D" uid="uid://cfa55cbac5wb1" path="res://graphics/decals/moss/moss_2.png" id="5_mb3y5"]
+[ext_resource type="Texture2D" uid="uid://c7h7chv74t1l2" path="res://graphics/decals/moss/moss_3.png" id="6_lx7ff"]
+[ext_resource type="Texture2D" uid="uid://boqyiljrc16wg" path="res://graphics/decals/moss/moss_4.png" id="7_y1ftl"]
+[ext_resource type="Texture2D" uid="uid://dtulwugl81fev" path="res://graphics/decals/moss/moss_5.png" id="8_ahylh"]
+[ext_resource type="Texture2D" uid="uid://bx716tjsmfh75" path="res://graphics/tilesets/outside_walls.png" id="9_66gbo"]
+[ext_resource type="Texture2D" uid="uid://cpdo7c3sojt4r" path="res://graphics/tilesets/soil.png" id="10_ttfj5"]
+[ext_resource type="PackedScene" uid="uid://dodrqqnmkembr" path="res://scenes/houses/house.tscn" id="11_ei01a"]
+[ext_resource type="PackedScene" uid="uid://dmq3u0otpn1nl" path="res://scenes/objects/steam_vent.tscn" id="12_h5t87"]
+[ext_resource type="PackedScene" uid="uid://b2tdi6o6lihke" path="res://scenes/objects/light_fan_animation.tscn" id="13_avvp2"]
+[ext_resource type="PackedScene" uid="uid://befcmmecm6y6w" path="res://scenes/container/crate.tscn" id="17_dk8lh"]
+[ext_resource type="PackedScene" uid="uid://bgt7ypos5u8e2" path="res://scenes/container/toilet.tscn" id="18_ef2i1"]
+[ext_resource type="PackedScene" uid="uid://ts3seqoguptm" path="res://scenes/enemies/scout.tscn" id="18_ql086"]
+[ext_resource type="PackedScene" uid="uid://wtp1erhguh6b" path="res://scenes/enemies/hunter.tscn" id="19_5fpwv"]
+[ext_resource type="PackedScene" uid="uid://37w2aticst8x" path="res://scenes/enemies/car.tscn" id="19_up2bx"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ukqwt"]
+resource_name = "wall"
+texture = ExtResource("9_66gbo")
+texture_region_size = Vector2i(390, 390)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(195, 50, -72, 58, -68, -66, 195, -52)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-195, -50, 195, -62, 195, 64, -195, 52)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-195, -50, 72, -58, 68, 66, -195, 52)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-50, 195, -58, -72, 66, -68, 52, 195)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(60, 56, 66, 195, -54, 195, -58, -58, 195, -46, 195, 58)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-56, 60, -195, 66, -195, -54, 58, -58, 46, 195, -58, 195)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(50, -195, 66, 195, -54, 195, -52, -195)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(56, -60, 195, -66, 195, 54, -58, 58, -46, -195, 58, -195)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-60, -56, -66, -195, 54, -195, 58, 58, -195, 46, -195, -58)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(50, -195, 72, 44, -46, 40, -52, -195)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_anfer"]
+resource_name = "soil"
+texture = ExtResource("10_ttfj5")
+texture_region_size = Vector2i(390, 390)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0sd2e"]
+tile_size = Vector2i(390, 390)
+physics_layer_0/collision_layer = 4
+physics_layer_0/collision_mask = 11
+sources/0 = SubResource("TileSetAtlasSource_ukqwt")
+sources/1 = SubResource("TileSetAtlasSource_anfer")
+
+[sub_resource type="Curve2D" id="Curve2D_mjvpu"]
+_data = {
+"points": PackedVector2Array(-632.354, -598.718, 632.354, 598.718, -377, 2484, 0, 0, 0, 0, 258, 3830, 0, 0, 0, 0, 372, 5671, 0, 0, 0, 0, -682, 6674, 0, 0, 0, 0, -3400, 7081, 0, 0, 0, 0, -5825, 4909, 0, 0, 0, 0, -5419, 2217, 0, 0, 0, 0, -3692, 1315, -480.993, -3.36359, 480.993, 3.36359, -2028, 1011, -460.811, -938.44, 460.811, 938.44, -377, 2484)
+}
+point_count = 10
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_vgddu"]
+vertices = PackedVector2Array(2485.79, 2280, 1589.33, 2143.26, 1768.66, 2063.77, 1625.66, 1466.27, 2217.32, 1754.86, 2478.12, 2121.59, 2640.4, 2214.46, 2628.38, 2280, 2697.03, 2432.94, 2857.92, 2259.99, 2938.21, 2426.99, 5150.93, 3162.62, 4983.49, 3173.36, 4966.53, 2823, 5145.06, 2282.9, 4827.37, 2823, 3801.83, 2744.72, 3795.8, 2419.89, 2604.47, 2391.2, 3542.74, 2409.93, 3271.61, 2448.95, 3729.93, 2426.95)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2), PackedInt32Array(0, 2, 3, 4, 5), PackedInt32Array(0, 5, 6, 7), PackedInt32Array(8, 7, 6, 9, 10), PackedInt32Array(11, 12, 13, 14), PackedInt32Array(15, 16, 17, 14, 13), PackedInt32Array(8, 18, 7), PackedInt32Array(10, 9, 14, 19), PackedInt32Array(19, 20, 10), PackedInt32Array(19, 14, 17), PackedInt32Array(19, 17, 21)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(2485, 2114, 2224, 1747, 1611, 1448, 1757, 2058, 1554, 2148, 2485, 2290, 2616, 2290, 2593, 2397, 2695, 2443, 2938, 2437, 3272, 2459, 3543, 2420, 3730, 2437, 3786, 2431, 3792, 2754, 4827, 2833, 4957, 2833, 4974, 3184, 5161, 3172, 5155, 2273, 2859, 2250, 2644, 2205)])
+
+[node name="Outside" instance=ExtResource("1_wjwx6")]
+script = ExtResource("2_35dd1")
+
+[node name="gate" parent="." index="1" instance=ExtResource("2_0mqcq")]
+z_index = 1
+position = Vector2(4, -1)
+
+[node name="crate" parent="." index="2" instance=ExtResource("17_dk8lh")]
+z_index = 1
+position = Vector2(800, 1058)
+
+[node name="toilet" parent="." index="3" instance=ExtResource("18_ef2i1")]
+z_index = 1
+position = Vector2(1217, 964)
+
+[node name="ground" parent="." index="4"]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="soil" type="Sprite2D" parent="ground" index="0"]
+texture_repeat = 2
+position = Vector2(486, 533)
+texture = ExtResource("2_33dr5")
+region_enabled = true
+region_rect = Rect2(-4654.49, -1179.45, 22000, 16000.1)
+
+[node name="decoration" type="Sprite2D" parent="ground" index="1"]
+modulate = Color(0.79, 0.645167, 0.4424, 1)
+position = Vector2(-513, 991)
+texture = ExtResource("3_f15u3")
+
+[node name="Moss1" type="Sprite2D" parent="ground" index="2"]
+position = Vector2(3211, 355)
+texture = ExtResource("4_nt2ec")
+
+[node name="Moss2" type="Sprite2D" parent="ground" index="3"]
+position = Vector2(2127, 299)
+texture = ExtResource("5_mb3y5")
+
+[node name="Moss3" type="Sprite2D" parent="ground" index="4"]
+position = Vector2(1134, 463)
+texture = ExtResource("6_lx7ff")
+
+[node name="Moss4" type="Sprite2D" parent="ground" index="5"]
+position = Vector2(3944, 385)
+texture = ExtResource("7_y1ftl")
+
+[node name="Moss5" type="Sprite2D" parent="ground" index="6"]
+position = Vector2(901, 1416)
+texture = ExtResource("8_ahylh")
+
+[node name="TileMap" type="TileMap" parent="ground" index="7"]
+tile_set = SubResource("TileSet_0sd2e")
+format = 2
+layer_0/name = "soil"
+layer_0/tile_data = PackedInt32Array(327674, 65537, 1, 262138, 65537, 1, 196602, 65537, 1, -196603, 1, 1, -131067, 1, 1, -131068, 65537, 1, -65532, 65537, 1, -65531, 1, 1, -65533, 65537, 1, -131069, 65537, 1, -131070, 65537, 1, 5, 1, 2, 6, 65537, 2, 7, 65537, 2, 8, 65537, 2, 9, 65537, 2, 10, 65537, 1, 65546, 1, 1, 131082, 1, 1, 196618, 1, 1, 262154, 1, 1, 393210, 65537, 1, 393211, 65537, 1, 393212, 65537, 1, 393213, 65537, 1, 393214, 65537, 1, 393215, 65537, 1, 327680, 65537, 1, 327681, 65537, 1, 327682, 65537, 1, 327683, 65537, 1, 327684, 65537, 1, 327685, 65537, 1, 327686, 65537, 1, 327687, 65537, 1, 327688, 65537, 1, 327689, 65537, 1, 327690, 65537, 1)
+layer_1/name = "Walls"
+layer_1/tile_data = PackedInt32Array(6, 65536, 0, 8, 65536, 0, 9, 65536, 0, 10, 131072, 1, 65546, 0, 2, 131082, 0, 2, 196618, 0, 2, 262154, 0, 2, 327690, 131072, 2, 327689, 65536, 0, 327688, 65536, 0, 327687, 65536, 0, 393212, 65536, 0, 393211, 65536, 0, 393210, 65536, 2, 327674, 0, 2, 262138, 0, 2, 131066, 0, 2, 65530, 0, 2, 131077, 1, 0, 131078, 65537, 0, 131079, 131073, 0, 196615, 131073, 1, 262151, 131073, 2, 262150, 65537, 2, 262149, 1, 2, 196613, 1, 1, 196614, 65537, 1, 196602, 0, 2, 7, 65536, 0, 5, 65536, 2, -65531, 0, 2, -131067, 0, 2, -196603, 0, 2, 393222, 0, 2, 524294, 0, 2, 589830, 65536, 2, 589831, 65536, 0, 589832, 65536, 0, 589833, 131072, 1, 655369, 65536, 2, 655370, 131072, 2, 589834, 0, 2, 524298, 0, 2, 458762, 65536, 1, 458763, 65536, 0, 458764, 131072, 1, 524300, 65536, 2, 524301, 131072, 2, 393223, 65536, 0, 393224, 65536, 0, 458761, 0, 2, 393225, 131072, 1)
+
+[node name="house" parent="ground" index="8" instance=ExtResource("11_ei01a")]
+position = Vector2(-2555, 4654)
+rotation = 3.80831
+
+[node name="SteamVent" parent="ground" index="9" instance=ExtResource("12_h5t87")]
+position = Vector2(178, 444)
+
+[node name="LightFanAnimation" parent="ground" index="10" instance=ExtResource("13_avvp2")]
+position = Vector2(-2955, 2851)
+frame_progress = 0.949655
+
+[node name="Scout" parent="Enemies" index="0" instance=ExtResource("18_ql086")]
+position = Vector2(852, 1714)
+
+[node name="Hunter" parent="Enemies" index="1" instance=ExtResource("19_5fpwv")]
+position = Vector2(4521, 2548)
+
+[node name="player" parent="." index="9"]
+z_index = 2
+position = Vector2(1814, 1735)
+
+[node name="CarPath" type="Path2D" parent="." index="11"]
+curve = SubResource("Curve2D_mjvpu")
+
+[node name="Car" parent="CarPath" index="0" instance=ExtResource("19_up2bx")]
+position = Vector2(-377, 2484)
+rotation = 0.758082
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." index="12"]
+navigation_polygon = SubResource("NavigationPolygon_vgddu")
+
+[connection signal="player_entered_gate" from="gate" to="." method="_on_gate_player_entered_gate"]
+[connection signal="player_entered" from="ground/house" to="." method="_on_house_player_entered"]
+[connection signal="player_exitted" from="ground/house" to="." method="_on_house_player_exitted"]

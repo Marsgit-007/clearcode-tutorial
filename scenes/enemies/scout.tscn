@@ -1,0 +1,56 @@
+[gd_scene load_steps=7 format=3 uid="uid://ts3seqoguptm"]
+
+[ext_resource type="Texture2D" uid="uid://ten0d06h3diq" path="res://graphics/enemies/scout.png" id="1_3o4ji"]
+[ext_resource type="Script" path="res://scenes/enemies/scout.gd" id="1_husjo"]
+[ext_resource type="Shader" path="res://scenes/enemies/scout.gdshader" id="2_osrdc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p286r"]
+shader = ExtResource("2_osrdc")
+shader_parameter/color = Color(0.835294, 0.921569, 0.980392, 1)
+shader_parameter/progress = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_obtef"]
+radius = 52.0384
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ttshh"]
+radius = 538.182
+
+[node name="Scout" type="CharacterBody2D" groups=["Entity", "scouts"]]
+collision_layer = 2
+collision_mask = 11
+script = ExtResource("1_husjo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_p286r")
+position = Vector2(40, 27)
+rotation = 1.5708
+texture = ExtResource("1_3o4ji")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("CircleShape2D_obtef")
+
+[node name="AttackArea" type="Area2D" parent="."]
+visible = false
+collision_layer = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+shape = SubResource("CircleShape2D_ttshh")
+
+[node name="LaserSpawnPositions" type="Node2D" parent="."]
+
+[node name="Marker2D" type="Marker2D" parent="LaserSpawnPositions"]
+position = Vector2(117, -27)
+
+[node name="Marker2D2" type="Marker2D" parent="LaserSpawnPositions"]
+position = Vector2(127, 11)
+
+[node name="LaserCoolDown" type="Timer" parent="."]
+
+[node name="Invulnerable" type="Timer" parent="."]
+wait_time = 0.2
+
+[connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]
+[connection signal="body_exited" from="AttackArea" to="." method="_on_attack_area_body_exited"]
+[connection signal="timeout" from="LaserCoolDown" to="." method="_on_laser_cool_down_timeout"]
+[connection signal="timeout" from="Invulnerable" to="." method="_on_invulnerable_timeout"]
